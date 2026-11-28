@@ -17,10 +17,16 @@ preferred-citation:
   authors:
     - family-names: Liu
       given-names: Jiakai
+    - family-names: Park
+      given-names: Cheol-Soo
+    - family-names: Bai
+      given-names: Liang
+    - family-names: Zhao
+      given-names: Huaichao
+    - family-names: Piscitelli
+      given-names: Marco Savino
     - family-names: Chen
       given-names: Yongbao
-    - family-names: Luo
-      given-names: Jiahang
     - family-names: Chen
       given-names: Zhe
   year: 2026
